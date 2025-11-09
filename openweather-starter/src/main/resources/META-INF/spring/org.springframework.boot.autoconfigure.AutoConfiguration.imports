@@ -1,0 +1,4 @@
+com.greatstep.config.OpenWeatherMapAutoConfiguration
+com.greatstep.config.CacheConfig
+com.greatstep.config.CacheConfigPolling
+com.greatstep.config.AbstractCacheConfig

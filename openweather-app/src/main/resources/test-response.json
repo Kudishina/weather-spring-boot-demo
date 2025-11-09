@@ -1,0 +1,30 @@
+{
+  "lat": 55.7504,
+  "lon": 37.6175,
+  "timezone": "Europe/Moscow",
+  "timezone_offset": 10800,
+  "current": {
+    "dt": 1762626291,
+    "sunrise": 1762577417,
+    "sunset": 1762608979,
+    "temp": 282.4,
+    "feels_like": 282.4,
+    "pressure": 1018,
+    "humidity": 69,
+    "dew_point": 277.01,
+    "uvi": 0,
+    "clouds": 100,
+    "visibility": 10000,
+    "wind_speed": 0.9,
+    "wind_deg": 328,
+    "wind_gust": 1.42,
+    "weather": [
+      {
+        "id": 804,
+        "main": "Clouds",
+        "description": "overcast clouds",
+        "icon": "04n"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+# Application name for Spring Boot context
+spring.application.name: openweather-app
+
+# OpenWeatherMap SDK Configuration
+openweather-starter:
+  # API key for OpenWeatherMap service authentication
+  # Required for SDK operation - replace with your actual API key
+  apiKey: e76f7d268e7fdd84ca4749b4e3f82ac9
+
+  # HTTP timeout in seconds for API requests
+  # Maximum wait time for OpenWeatherMap API responses
+  timeout: 10
+
+  # Base URL for OpenWeatherMap API endpoints
+  host: http://api.openweathermap.org
+
+  # API version selection
+  # true: use legacy API version 2.5
+  # false: use current API version 3.0 (One Call API)
+  useOldApi: true
+
+  # Cache Time-To-Live in minutes
+  # How long weather data remains fresh in cache (1 minute for testing)
+  cache-ttl: 1
+
+  # Maximum number of cities to cache simultaneously
+  # When limit is reached, least recently used cities are evicted (1 city for testing)
+  cache-size: 1
+
+  # Measurement units for weather data
+  # METRIC: Celsius, meters/sec, meters
+  # IMPERIAL: Fahrenheit, miles/hour, miles
+  # STANDARD: Kelvin, meters/sec, meters
+  units: METRIC
+
+  # SDK operation mode
+  # ON_DEMAND: Update cache only when explicitly requested
+  # POLLING: Automatically refresh cache periodically for zero-latency responses
+  mode: ON_DEMAND

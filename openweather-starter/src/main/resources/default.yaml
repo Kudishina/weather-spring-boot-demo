@@ -1,0 +1,37 @@
+openweather-starter:
+  # API key for OpenWeatherMap authentication
+  # Required for SDK operation
+  apiKey: grhgergbvjuer123y
+
+  # HTTP timeout in seconds for API requests
+  # Defines maximum wait time for API responses
+  timeout: 10
+
+  # Base URL for OpenWeatherMap API
+  # Default: https://api.openweathermap.org
+  host: https://api.openweathermap.org
+
+  # Use legacy API version 2.5 instead of current 3.0
+  # When false: uses modern One Call API 3.0
+  # When true: uses legacy Weather API 2.5
+  useOldApi: false
+
+  # Cache Time-To-Live in minutes
+  # Determines how long weather data remains fresh in cache
+  # Default: 10 minutes (meets SDK requirements)
+  cache-ttl: 10
+
+  # Maximum number of cities to cache simultaneously
+  # When limit is reached, least recently used cities are evicted
+  # Default: 10 cities (meets SDK requirements)
+  cache-size: 10
+
+  # Measurement units for temperature and wind speed
+  # Options: METRIC, IMPERIAL, STANDARD
+  # METRIC: Celsius, meters/sec
+  units: METRIC
+
+  # SDK operation mode
+  # ON_DEMAND: Update cache only on client requests
+  # POLLING: Automatically refresh cache every 10 minutes for zero-latency
+  mode: POLLING
